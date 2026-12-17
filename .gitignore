@@ -1,0 +1,15 @@
+.DS_Store
+.MATLABDriveTag
+*.asv
+*.mat
+*.set
+*.fdt
+*.edf
+*.bdf
+*.csv
+*.fig
+*.log
+data/*.txt
+eeglab*/
+output/
+results/
