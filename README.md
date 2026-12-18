@@ -15,7 +15,7 @@ MATLAB analysis of EEG and center-of-pressure (**CoP**) recordings before (**T0*
 - Compute displacement, variability, sway length and average velocity in medio-lateral and antero-posterior directions.
 - Estimate a **95% confidence ellipse** and display stabilograms and the CoP trajectory.
 
-The [final report](report/Project1_final_report.pdf) contains the original T0/T1 figures, methods and interpretation. It is preserved unchanged; its results have not been independently regenerated for this repository. The coursework describes an individual before/after comparison.
+The [final report](report/Project1_final_report.pdf) contains the original T0/T1 figures, methods and interpretation. The coursework describes an individual before/after comparison.
 
 ## Contents
 
@@ -34,7 +34,7 @@ report/                 Original final report (12 pages)
 
 ## Run
 
-Requirements: **MATLAB**, **Signal Processing Toolbox**, **Statistics and Machine Learning Toolbox**, and **EEGLAB** (`readlocs`, `topoplot`). The recovered project uses an EEGLAB 2024.2 installation. EEGLAB is installed separately and must be available on the MATLAB path.
+Requirements: **MATLAB**, **Signal Processing Toolbox**, **Statistics and Machine Learning Toolbox**, and **EEGLAB** (`readlocs`, `topoplot`). The original project uses an EEGLAB 2024.2 installation. EEGLAB is installed separately and must be available on the MATLAB path.
 
 1. Provide the authorized local inputs described in [data/README.md](data/README.md).
 2. Make EEGLAB's functions available on the MATLAB path.
@@ -48,13 +48,11 @@ Project1_T1
 
 The scripts display EEG spectra/topographies and postural plots, with computed descriptors retained in the MATLAB workspace. The setup function checks the required input files and key dependencies before analysis.
 
-## Provenance
+## Implementation
 
-The T0/T1 pair comes from the recovered `project1` download package; the duplicate `project1-2` package contains identical scripts. The three analysis functions are preserved unchanged from the local MATLAB course folder.
+`Project1_T0.m` and `Project1_T1.m` share the functions in `functions/` and the input checks in `setup_project.m`. Paths are relative to the repository. CoP interval endpoints are rounded to integer sample indices.
 
-For this repository, the scripts use paths relative to their location and the shared setup function. CoP interval endpoints are explicitly rounded to integer sample indices, including the fractional endpoints in the recovered T1 script. The remaining analysis is preserved from the recovered code. Earlier variants and the second PDF copy remain in the local archive.
-
-The report is the original Desktop PDF. A later-processed PDF from Downloads has the same extracted text and is retained locally as a separate version.
+The report includes the methods, T0/T1 figures and interpretation. The analysis functions retain the coursework calculations.
 
 ## Input availability
 
